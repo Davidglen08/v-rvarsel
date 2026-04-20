@@ -1,0 +1,35 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-image: url('https://wallpapercave.com/wp/wp9294651.jpg');
+    background-size: cover;
+}
+
+h1 {
+    color: chocolate;
+}
+
+#showWeather {
+    background-color: chocolate;
+    color: black;
+    width: 100px;
+    height: 30px;
+}
+
+#city-input {
+    background-color: white;
+    border: 5px solid chocolate;
+    outline-style: none;
+    color: black;
+    width: 200px;
+    height: 30px;
+    opacity: 0.5;
+}
+
+h3 {
+    color: white;
+}
